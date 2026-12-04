@@ -4,7 +4,7 @@ description: A library providing a tuple data structure.
 repository: https://github.com/google/tuple.dart
 
 environment:
-  sdk: '>=2.17.0 <3.0.0'
+  sdk: ">=3.0.0 <4.0.0"
 
 dependencies:
 

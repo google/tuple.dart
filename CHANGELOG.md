@@ -1,3 +1,7 @@
+## Unreleased
+
+- Require Dart 3.0 or later.
+
 ## 2.0.2
 
 - Update the readme to indicate that this package is considered feature
