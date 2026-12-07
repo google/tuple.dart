@@ -1,3 +1,7 @@
+## 2.0.3
+
+- Update the readme to indicate that this package is discontinued.
+
 ## 2.0.2
 
 - Update the readme to indicate that this package is considered feature
