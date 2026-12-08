@@ -2,12 +2,15 @@
 [![Pub](https://img.shields.io/pub/v/tuple.svg)](https://pub.dev/packages/tuple)
 [![package publisher](https://img.shields.io/pub/publisher/tuple.svg)](https://pub.dev/packages/tuple/publisher)
 
+> [!CAUTION]
+> This package has been discontinued and is no longer maintained. Please use
+> Dart [Records](https://dart.dev/language/records) instead, which cover the
+> same use cases with native language support. Existing uses of `package:tuple`
+> will continue to work, however this package will not receive further updates.
+
 A library providing a tuple data structure.
 
-## Status - discontinued
-
-This package has been discontinued. Please use Dart
-[Records](https://dart.dev/language/records) instead:
+## Using Dart Records instead
 
 > Records are an anonymous, immutable, aggregate type. Like other collection
   types, they let you bundle multiple objects into a single object.
@@ -16,10 +19,6 @@ This package has been discontinued. Please use Dart
   var record = (123, true);
   print('${record.$1}: ${record.$2}');
 ```
-
-Records cover the same use cases as `package:tuple` with native language
-support. Existing uses of `package:tuple` will continue to work, however this
-package is no longer maintained and will not receive further updates.
 
 ## Usage example
 
